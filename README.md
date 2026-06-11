@@ -2,6 +2,10 @@
 
 A MATLAB front-end for building functional-connectivity Circos chord plots.
 
+![Example Circos output](docs/images/example_circos_output.png)
+
+![GUI overview](docs/images/gui_overview.png)
+
 This project does not reimplement Circos. MATLAB is used to manage nodes, edge groups, colors, transparency, and export paths; Circos/Perl is still used as the rendering backend.
 
 ## What It Does
