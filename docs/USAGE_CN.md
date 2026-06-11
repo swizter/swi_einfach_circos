@@ -7,7 +7,7 @@
 ```matlab
 cd('C:\path\to\swi_einfach_circos')
 addpath(genpath(pwd))
-CircosBuilderApp
+swi_einfach_circos
 ```
 
 ## 2. 第一次测试
@@ -153,4 +153,3 @@ examples/example_export/
 ```
 
 该目录是生成物，不需要提交到 GitHub。
-

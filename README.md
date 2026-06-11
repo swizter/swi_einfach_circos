@@ -29,6 +29,7 @@ examples/osas_style/  Built-in OSAS-style node and edge example
 docs/                 Chinese usage, design, and Circos installation notes
 templates/            Notes about generated Circos config structure
 run_example_export.m  Scripted export example
+swi_einfach_circos.m  GUI startup command
 ```
 
 Generated files are intentionally ignored:
@@ -59,7 +60,7 @@ In MATLAB:
 ```matlab
 cd('C:\path\to\swi_einfach_circos')
 addpath(genpath(pwd))
-CircosBuilderApp
+swi_einfach_circos
 ```
 
 In the GUI:
@@ -139,4 +140,3 @@ color = 255,0,0,0.300
 - Nonzero matrix entries are treated as edges.
 - Edge ribbon coordinates currently follow the OSAS example style: `20000 800000`.
 - The GUI creates temporary project files in `buffer/` when exporting PNG files.
-
