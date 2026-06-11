@@ -1,0 +1,91 @@
+SWI Einfach Circos - Circos 安装与检查说明
+
+1. 检查 Perl
+
+在 Windows 命令提示符或 PowerShell 中运行：
+
+perl -v
+
+如果能看到 Perl 版本信息，说明 Perl 可用。
+如果提示找不到命令，请安装 Strawberry Perl：
+
+https://strawberryperl.com/
+
+安装后重新打开 MATLAB 或命令行，再次运行 perl -v。
+
+
+2. 安装 Circos 依赖模块
+
+在命令行逐条运行：
+
+cpan install Config::General
+cpan install GD
+cpan install GD::Polyline
+cpan install Math::Bezier
+cpan install Math::VecStat
+cpan install Regexp::Common
+cpan install List::MoreUtils
+cpan install Params::Validate
+cpan install Readonly
+
+如果某条失败，可以重新运行该条命令。
+
+
+3. 安装 Circos
+
+推荐安装目录：
+
+C:\Applications\circos
+
+下载 Circos：
+
+http://circos.ca/distribution/circos-0.69-9.tgz
+
+解压后建议路径类似：
+
+C:\Applications\circos\circos-0.69-9
+
+Circos 主程序路径应该类似：
+
+C:\Applications\circos\circos-0.69-9\bin\circos
+
+在 GUI 的 Circos bin path 中填写这个路径。
+
+
+4. 命令行测试
+
+运行：
+
+perl C:\Applications\circos\circos-0.69-9\bin\circos
+
+如果看到 Circos 相关输出，说明 Perl 可以调用 Circos。
+没有配置文件时报错是正常的，关键是不能提示 perl 不存在或找不到 circos 文件。
+
+
+5. GUI 内检查
+
+在 SWI Einfach Circos 界面中点击：
+
+Check dependencies
+
+如果成功，会提示：
+
+Perl: OK
+Circos path: OK
+
+如果失败，请检查：
+
+- MATLAB 是否能访问 perl 命令。
+- Circos bin path 是否指向 bin\circos 文件。
+- Perl 模块是否安装完整。
+
+
+6. 导出日志
+
+点击 Export PNG file 时，GUI 会通过 MATLAB 的 system 命令调用 Circos。
+
+如果没有生成 PNG，请查看导出文件夹中的：
+
+circos_run_log.txt
+
+这个文件包含实际执行的命令和 Circos 命令行输出。

@@ -1,0 +1,12 @@
+# Generated Circos output
+/buffer/
+/outputs/
+/examples/example_export/
+
+# MATLAB autosave/temporary files
+*.asv
+*.m~
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
